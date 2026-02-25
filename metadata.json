@@ -1,0 +1,5 @@
+{
+  "name": "Productive Family",
+  "description": "A warm, community-driven food marketplace for home-cooked meals.",
+  "requestFramePermissions": ["geolocation"]
+}
